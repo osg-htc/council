@@ -11,7 +11,8 @@
 | Fermi National Accelerator Laboratory | Elizabeth Sexton-Kennedy, FNAL; _alternate_ Oliver Gutsche, FNAL | OSG Council Chair and Campus users and resource provider |
 | PATh Partnership | Miron Livny, University of Wisconsin–Madison | Software provider |
 | IceCube Collaboration                             | David Schultz, Wisconsin IceCube Particle Astrophysics Center | User community                           |
-| IRIS-HEP Software Institute                       | Peter Elmer, Princeton University; _alternate_ Brian Bockelman, Morgridge Institute for Research | User community |
+| IRIS-HEP Software Institute                       | Derek Weitzel, UNL; _alternate_ Shawn McKee, U.Michigan | User community |
+| FabAID PI | Brian Bockelman, Morgridge Institute for Research | Software provider |
 | Jefferson Laboratory | Brad Sawatzky, Jefferson Laboratory | Campus users (GlueX) and resource provider |
 | LIGO | Peter Couvares, Caltech |  OSG Executive Director and User community |
 | Lawrence Berkely National Laboratory | Wahid Bhimji, Berkeley Lab | Resource provider, user community |
