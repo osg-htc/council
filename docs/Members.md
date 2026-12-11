@@ -8,14 +8,14 @@
 | DOSAR Collaboration                               | Horst Severini, University of Oklahoma            | Education                                              |
 | DUNE-US | Ken Herner, FNAL; _alternate_ Michael Kirby, BNL | User community |
 | Energy Sciences Network (ESnet) | Inder Monga; _alternate_  Eli Dart | Resource provider |
-| Fermi National Accelerator Laboratory | Elizabeth Sexton-Kennedy, FNAL; _alternate_ Oliver Gutsche, FNAL | OSG Council Chair and Campus users and resource provider |
+| Fermi National Accelerator Laboratory | Elizabeth Sexton-Kennedy, FNAL; _alternate_ Oliver Gutsche, FNAL | Campus users and resource provider |
 | PATh Partnership | Miron Livny, University of Wisconsin–Madison | Software provider |
 | IceCube Collaboration                             | David Schultz, Wisconsin IceCube Particle Astrophysics Center | User community                           |
 | IRIS-HEP Software Institute                       | Derek Weitzel, UNL; _alternate_ Shawn McKee, U.Michigan | User community |
 | FabAID PI | Brian Bockelman, Morgridge Institute for Research | Software provider |
 | Jefferson Laboratory | Brad Sawatzky, Jefferson Laboratory | Campus users (GlueX) and resource provider |
 | LIGO | Peter Couvares, Caltech |  OSG Executive Director and User community |
-| Lawrence Berkely National Laboratory | Wahid Bhimji, Berkeley Lab | Resource provider, user community |
+| Lawrence Berkeley National Laboratory | Wahid Bhimji, Berkeley Lab | Resource provider, user community |
 | Brookhaven National Laboratory                 | Jerome Lauret, BNL                                | User community                                         |
 | SLAC National Accelerator Laboratory              | Adam Bolton, SLAC                                 | Campus users, resource provider, and theory users      |
 | Syracuse University                               | Eric Sedore, Syracuse University                  | Past OSG Council Chair, User community and resource provider |
@@ -29,7 +29,7 @@
 
 | Member name/dates                                      | Affiliation                                           |
 |:-------------------------------------------------------|:------------------------------------------------------|
-| Debbie Bard until November 2026                        | Lawrence Berkely National Laboratory                  |
+| Debbie Bard until November 2026                        | Lawrence Berkeley National Laboratory                  |
 | Amber Boehnlein until March 2026                       | Thomas Jefferson National Laboratory                  |
 | Richard Dubois until July 2024                         | SLAC National Accelerator Laboratory                  |
 | Don Krieger                                            | University of Pittsburgh                              |
