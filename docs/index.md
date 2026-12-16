@@ -10,12 +10,13 @@ The OSG Council is the governing body of the OSG Consortium.
 ## Contact Information
 
 ### Chair
--   [Elizabeth Sexton-Kennedy](mailto:sexton@fnal.gov), Fermi National Accelerator Laboratory
+-  [Shawn McKee](mailto:smckee@umich.edu), University of Michigan
 
 ### Past Chair (backup) 
--   [Eric Sedore](mailto:essedore@syr.edu), Syracuse University
+-  [Elizabeth Sexton-Kennedy](mailto:sexton@fnal.gov), Fermi National Accelerator Laboratory
 
 ### Past Chairs
+-   Eric Sedore, Syracuse University
 -   Rob Gardner, University of Chicago
 -   Ken Bloom, University of Nebraska&ndash;Lincoln
 -   David Swanson, University of Nebraska&ndash;Lincoln
