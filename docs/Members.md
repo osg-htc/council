@@ -21,6 +21,7 @@
 | Syracuse University                               | Eric Sedore, Syracuse University                  | Past OSG Council Chair, User community and resource provider |
 | University of California San Diego                | Frank Würthwein, UCSD/SDSC                                   | Campus users and resource provider                     |
 | University of Chicago, Physical Sciences Division | Rob Gardner, UChicago                             | Past OSG Council Chair, campus resource provider, User community |
+| University of Michigan                            | Shawn McKee, University of Michigan               | OSG Council Chair, IRIS-HEP Software Institute, User community |
 | University of Nebraska, Holland Computing Center | Ken Bloom, UNL; _alternate_ Hongfeng Yu, UNL | Past OSG Council Chair and resource provider |
 | US ATLAS Collaboration | Verena Martinez Outschoorn, University of Massachusetts Amherst; _alternate_ Paolo Calafiura, LBNL | User community |
 | US CMS Collaboration | Tulika Bose, University of Wisconsin-Madison; _alternate_ Dirk Hufnagel, FNAL | User community |
